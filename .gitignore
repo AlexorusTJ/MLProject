@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 requirements.txt
+artifacts
+logs
+notebook
